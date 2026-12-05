@@ -1,0 +1,13 @@
+# Core pipeline
+requests>=2.31
+beautifulsoup4>=4.12
+numpy>=1.24
+python-dotenv>=1.0
+sentence-transformers>=2.7
+
+# LLM providers (both are imported lazily; install both so you can switch freely)
+openai>=1.30
+anthropic>=0.30
+
+# Optional web UI
+streamlit>=1.33
